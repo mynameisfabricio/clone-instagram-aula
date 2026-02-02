@@ -1,4 +1,4 @@
-# 📱 Clone do Instagram
+# Clone do Instagram
 
 Bem-vindo!  
 Esse é um app de **clone do Instagram**.
